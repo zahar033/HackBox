@@ -1,0 +1,15 @@
+{
+  "app_name": "HackBox",
+  "version": "0.2.0",
+  "results_dir": "results",
+  "database": {
+    "path": "database/hackbox.db"
+  },
+  "nuclei": {
+    "binary": "nuclei",
+    "templates_dir": "",
+    "default_profile": "basic_web_audit",
+    "rate_limit": 150,
+    "timeout": 10
+  }
+}
